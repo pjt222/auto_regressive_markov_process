@@ -109,9 +109,3 @@ quarto render reports/framework_progress.qmd --to html
 11. **Learnable coupling topology** (#51): gated rotation instead of fixed blocks
 12. **Re-run #40 with gradient-based optimizer** for fair discrete spinor comparison
 13. **Performance**: CUDA blockDim restructuring (#53), numba-accelerate remaining ES scripts (#54)
-
-## Team Activation (REQUIRED when user requests a team)
-
-When the user asks to activate or use a team: (1) call `ToolSearch("select:TeamCreate")` to load the TeamCreate tool, (2) read the team definition from `/mnt/d/dev/p/agent-almanac/teams/<team-name>.md`, (3) call `TeamCreate` with the team configuration. Do NOT fall back to spawning individual agents via the Agent tool — always use TeamCreate for team requests.
-
-Available teams are listed in `/mnt/d/dev/p/agent-almanac/teams/_registry.yml`.
